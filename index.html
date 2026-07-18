@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد حسان حاجی‌زاده</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: radial-gradient(circle at center, #1e293b, #020617); color: #f8fafc; min-height: 100vh; display: flex; justify-content: center; align-items: center; overflow: hidden; position: relative; }
+        
+        .particles { position: absolute; width: 100%; height: 100%; z-index: 0; background-image: radial-gradient(white, transparent 2px); background-size: 50px 50px; animation: moveParticles 20s linear infinite; opacity: 0.15; }
+        @keyframes moveParticles { from { background-position: 0 0; } to { background-position: 1000px 1000px; } }
+
+        .bg-balls-container { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+        .volleyball { position: absolute; width: 60px; height: 60px; border-radius: 50%; background: conic-gradient(#facc15 0deg 120deg, #3b82f6 120deg 240deg, #facc15 240deg 360deg); box-shadow: 0 0 20px rgba(250, 204, 21, 0.3); border: 1px solid rgba(255,255,255,0.2); will-change: transform; }
+
+        .content-container { width: 90%; max-width: 400px; text-align: center; z-index: 10; padding: 30px; background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(15px); border-radius: 30px; border: 1px solid rgba(255, 255, 255, 0.1); }
+        .profile-container { width: 120px; height: 120px; margin: 0 auto 20px auto; border-radius: 50%; padding: 3px; background: linear-gradient(135deg, #facc15, #3b82f6); }
+        .profile-img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+
+        h1 { font-size: 1.6rem; margin-bottom: 5px; color: #fff; }
+        .subtitle { color: #facc15; font-size: 0.9rem; margin-bottom: 20px; display: block; }
+        .bio { font-size: 0.95rem; line-height: 1.8; color: #e2e8f0; margin-bottom: 20px; }
+        
+        .text-highlight { color: #60a5fa; font-weight: bold; }
+
+        .social-links { display: flex; justify-content: center; gap: 15px; }
+        .social-btn { width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; background: rgba(255,255,255,0.1); border-radius: 12px; }
+        .social-btn svg { width: 20px; height: 20px; fill: #fff; }
+    </style>
+</head>
+<body>
+
+    <div class="particles"></div>
+    <div class="bg-balls-container">
+        <div class="volleyball" id="b1"></div>
+        <div class="volleyball" id="b2"></div>
+        <div class="volleyball" id="b3"></div>
+    </div>
+
+    <div class="content-container">
+        <div class="profile-container">
+            <img class="profile-img" src="https://i.ibb.co/wNn3Vpwz/1000150713.png" alt="محمد حسان حاجی‌زاده">
+        </div>
+        <h1>محمد حسان حاجی‌زاده</h1>
+        <span class="subtitle">طراح و هنرمند خلاق</span>
+        <p class="bio">
+            سلام! من محمد حسان هستم. به دنیای هنر و طراحی علاقه زیادی دارم و با <span class="text-highlight">طراحی سایت، لوگو و پوسترهای خاص</span> سعی می‌کنم ایده‌ها رو به واقعیت تبدیل کنم. 🎨
+            وقتی پشت سیستم نیستم، تمام انرژی‌ام رو توی زمین <span class="text-highlight">والیبال</span> تخلیه می‌کنم. عاشق هیجان و چالش‌های جدیدم؛ چه توی دنیای طراحی، چه توی بازی! 🏐 
+            خوشحال می‌شم با هم در ارتباط باشیم. ✨
+        </p>
+        <div class="social-links">
+            <a href="tel:09055745582" class="social-btn"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+            <a href="https://wa.me/989055745582" class="social-btn"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.005 0C5.378 0 0 5.378 0 12.005c0 2.094.547 4.14 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.643 1.437h.005c6.627 0 12.005-5.378 12.005-12.005 0-3.217-1.25-6.238-3.522-8.511z"/></svg></a>
+            <a href="https://t.me/whassanir" class="social-btn"><svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.47-.52-.17L7.71 13.3 3.64 12c-.88-.28-.9-.88.19-1.3l15.89-6.13c.73-.28 1.37.16 1.14 1.13l-2.7 12.73c-.2.92-.75 1.15-1.5 0.72l-4.11-3.03-1.98 1.91c-.22.22-.4.41-.82.41z"/></svg></a>
+            <a href="https://instagram.com/mohammadhassan_hajizadeh" class="social-btn"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.64.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.67 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.69 3.93 4.2 2.39 7.45 2.24c1.27-.06 1.64-.07 4.85-.07zM12 0C8.74 0 8.33.01 7.05.07 2.69.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12c0 3.26.01 3.67.07 4.95.2 4.36 2.62 6.78 6.98 6.98 1.28.06 1.69.07 4.95.07 3.26 0 3.67-.01 4.95-.07 4.36-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95 0-3.26-.01-3.67-.07-4.95C21.73 2.69 19.31.27 14.95.07 13.67.01 13.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32A6.16 6.16 0 0 0 12 5.84zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/></svg></a>
+        </div>
+    </div>
+
+    <script>
+        const balls = [
+            { id: 'b1', x: 50, y: 50, vx: 2.5, vy: 2.2 },
+            { id: 'b2', x: 200, y: 150, vx: -2.2, vy: 2.8 },
+            { id: 'b3', x: 300, y: 250, vx: 3.0, vy: -2.5 }
+        ];
+
+        function update() {
+            balls.forEach(b => {
+                const el = document.getElementById(b.id);
+                b.x += b.vx; b.y += b.vy;
+                if (b.x <= 0 || b.x >= window.innerWidth - 60) b.vx *= -1;
+                if (b.y <= 0 || b.y >= window.innerHeight - 60) b.vy *= -1;
+                el.style.left = b.x + 'px';
+                el.style.top = b.y + 'px';
+            });
+            requestAnimationFrame(update);
+        }
+        update();
+    </script>
+</body>
+</html>
